@@ -33,7 +33,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # No computador próprio, preserva data/raw (cache de downloads e extratos do SIH) entre execuções
           clean: ${{ runner.environment == 'github-hosted' }}
