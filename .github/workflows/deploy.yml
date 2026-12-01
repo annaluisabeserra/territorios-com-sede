@@ -29,7 +29,7 @@ jobs:
       PUBLIC_ASSISTANT_ENABLED: ${{ vars.PUBLIC_ASSISTANT_ENABLED || 'false' }}
       SITE_URL: ${{ vars.SITE_URL || 'https://territorios.institutosdw.org' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           ref: main
       - uses: astral-sh/setup-uv@v7
