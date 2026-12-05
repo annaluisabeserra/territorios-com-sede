@@ -14,8 +14,8 @@
       "notes": "Base dos Dados (geobr/Ipea a partir do CNUC/MMA), polígonos em WKT"
     }
   ],
-  "status": "ok",
-  "status_reason": "",
+  "status": "stale",
+  "status_reason": "última atualização falhou: SourceUnavailable: ucs_uso_sustentavel: nenhuma URL utilizável. | [mirror] https://storage.googleapis.com/basedosdados-public/one-click-download/br_geobr_mapas/unidade_conservacao/unidade_conservacao.csv.gz: GEOSException: TopologyException: side location conflict at -39.445100023975861 -7.572495272758756. This can occur if the input geometry is invalid.",
   "pipeline_version": "0.1.0",
   "generated_at": "2026-11-14T02:32:29+00:00"
 }

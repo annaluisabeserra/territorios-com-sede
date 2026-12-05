@@ -1,0 +1,9 @@
+{
+  "output": "cadunico.parquet",
+  "uf": "MA",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "SourceUnavailable: MDS — CadÚnico (dados agregados por município): ferramentas do MDS sem API pública estável verificada. Referência: VIS Data / Cecad (MDS)",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T18:24:31+00:00"
+}

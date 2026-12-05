@@ -14,8 +14,8 @@
       "notes": "geobr v2.0.0 (Ipea) a partir da FUNAI, 2024"
     }
   ],
-  "status": "ok",
-  "status_reason": "",
+  "status": "stale",
+  "status_reason": "última atualização falhou: SourceUnavailable: funai_terras_indigenas: nenhuma URL utilizável. | [official] https://geoserver.funai.gov.br/geoserver/Funai/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=Funai:tis_poligonais&outputFormat=application/json: SourceUnavailable: todas as URLs falharam: | https://geoserver.funai.gov.br/geoserver/Funai/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=Funai:tis_poligonais&outputFormat=application/json [tentativa 1]: HTTPSConnectionPool(host='geoserver.funai.gov.b",
   "pipeline_version": "0.1.0",
   "generated_at": "2026-11-14T02:32:28+00:00"
 }

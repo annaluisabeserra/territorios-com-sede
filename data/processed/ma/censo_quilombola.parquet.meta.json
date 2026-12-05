@@ -1,0 +1,21 @@
+{
+  "output": "censo_quilombola.parquet",
+  "uf": "MA",
+  "sources": [
+    {
+      "source_id": "censo_quilombola",
+      "name": "IBGE — Censo 2022, pessoas quilombolas",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10089/periodos/2022/variaveis/4709?localidades=N6[N3[21]]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T17:49:06+00:00",
+      "sha256": "edb73de8301411d810291ccc4d5e304a4dc546b723f9d0404d2c4c03a32fb438",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10089 (População residente, total e quilombola, por sexo e grupos de idade, segundo localização e situação do domicílio); variável 4709 (Pessoas quilombolas)"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T17:49:06+00:00"
+}

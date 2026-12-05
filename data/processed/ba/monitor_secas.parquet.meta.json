@@ -1,0 +1,9 @@
+{
+  "output": "monitor_secas.parquet",
+  "uf": "BA",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "SourceUnavailable: Monitor de Secas: só 0 meses com shapefile encontrados; links vistos na página: ['/', 'favicon.ico', 'styles.2a099b2f75657047bb2a.css', 'http://brasil.gov.br', '/', 'favicon.ico', 'styles.2a099b2f75657047bb2a.css', 'http://brasil.gov.br'] (a página pode montar os links por JavaScript)",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T15:45:42+00:00"
+}

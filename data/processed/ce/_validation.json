@@ -8,8 +8,6 @@
     "municipios": 184,
     "populacao_total": 8794957,
     "fontes_indisponiveis": [
-      "censo_agua",
-      "censo_esgoto",
       "sih_drsai"
     ],
     "saltos_series": [

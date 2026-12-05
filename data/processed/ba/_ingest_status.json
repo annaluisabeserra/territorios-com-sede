@@ -2,28 +2,32 @@
   "municipios": {
     "status": "ok",
     "rows": 417,
-    "url_kind": "mirror",
-    "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_bd_diretorios_brasil/municipio/municipio.csv.gz"
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/29/municipios"
   },
   "malhas": {
     "status": "ok",
     "rows": 417,
-    "url_kind": "mirror",
-    "url": "https://github.com/ipea/geobr_prep_data/releases/download/v2.0.0/municipalities_2022_simplified.parquet"
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/29?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=municipio"
   },
   "populacao": {
     "status": "ok",
     "rows": 417,
-    "url_kind": "mirror",
-    "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_ibge_censo_2022/populacao_idade_sexo/populacao_idade_sexo_bdpro.csv.gz"
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10147/periodos/2022/variaveis/93?localidades=N6[N3[29]]"
   },
   "censo_agua": {
-    "status": "unavailable",
-    "reason": "FetchError: todas as URLs falharam:"
+    "status": "ok",
+    "rows": 28,
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10341/periodos/2022/variaveis/13550?localidades=N6[N3[29]]&classificacao=1821[all]"
   },
   "censo_esgoto": {
-    "status": "unavailable",
-    "reason": "FetchError: todas as URLs falharam:"
+    "status": "ok",
+    "rows": 417,
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10053/periodos/2022/variaveis/9598?localidades=N6[N3[29]]&classificacao=11558[all]"
   },
   "censo_lixo": {
     "status": "ok",
@@ -34,8 +38,8 @@
   "censo_quilombola": {
     "status": "ok",
     "rows": 417,
-    "url_kind": "mirror",
-    "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_ibge_censo_2022/populacao_grupo_idade_sexo_quilombola/populacao_grupo_idade_sexo_quilombola.csv.gz"
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10089/periodos/2022/variaveis/4709?localidades=N6[N3[29]]"
   },
   "censo_raca": {
     "status": "ok",
@@ -54,6 +58,12 @@
     "rows": 9613,
     "url_kind": "mirror",
     "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_mdr_snis/municipio_agua_esgoto/municipio_agua_esgoto.csv.gz"
+  },
+  "sinisa": {
+    "status": "ok",
+    "rows": 180,
+    "url_kind": "official",
+    "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_ESGOTO_Planilhas_2024.zip"
   },
   "ana_atlas": {
     "status": "ok",
@@ -80,20 +90,44 @@
     "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_geobr_mapas/unidade_conservacao/unidade_conservacao.csv.gz"
   },
   "censo_renda": {
-    "status": "unavailable",
-    "reason": "FetchError: todas as URLs falharam:"
+    "status": "ok",
+    "rows": 417,
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10295/periodos/2022/variaveis/13431?localidades=N6[N3[29]]"
   },
   "censo_indigenas": {
-    "status": "unavailable",
-    "reason": "FetchError: todas as URLs falharam:"
+    "status": "ok",
+    "rows": 417,
+    "url_kind": "official",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10168/periodos/2022/variaveis/350?localidades=N6[N3[29]]"
+  },
+  "sim_drsai": {
+    "status": "ok",
+    "rows": 5078,
+    "url_kind": "official",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOBA2024.dbc"
   },
   "sisagua": {
     "status": "unavailable",
-    "reason": "SourceUnavailable: Ministério da Saúde — SISAGUA (qualidade da água para consumo humano): sem acesso aos domínios do Ministério da Saúde no ambiente de construção e sem espelho público; módulo de leitura a implementar com a fonte em mãos. Referência: OpenDataSUS / dados.gov.br (conjuntos 'SISAGUA - Controle' e 'Vigilâ"
+    "reason": "SourceUnavailable: todas as URLs falharam: | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 1]: HTTPSConnectionPool(host='opendatasus.saude.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendatasus.saude.gov.br', port=443) at 0x7f6ad2552fc0>, 'Connection to opendatasus.saude.gov.br timed out. (conn"
   },
   "s2id": {
     "status": "unavailable",
-    "reason": "SourceUnavailable: MIDR — S2ID (decretos de situação de emergência e calamidade): sem acesso aos domínios gov.br no ambiente de construção e sem espelho público verificado. Referência: Sistema Integrado de Informações sobre Desastres (S2ID) e dados abertos do MIDR"
+    "reason": "SourceUnavailable: todas as URLs falharam: | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 1]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 2]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficia"
+  },
+  "monitor_secas": {
+    "status": "unavailable",
+    "reason": "SourceUnavailable: Monitor de Secas: só 0 meses com shapefile encontrados; links vistos na página: ['/', 'favicon.ico', 'styles.2a099b2f75657047bb2a.css', 'http://brasil.gov.br', '/', 'favicon.ico', 'styles.2a099b2f75657047bb2a.css', 'http://brasil.gov.br'] (a página pode montar os links por JavaScript)"
+  },
+  "censo_escolar": {
+    "status": "unavailable",
+    "reason": "SourceUnavailable: Censo Escolar: nenhum ano legível. | 2025: SourceUnavailable: todas as URLs falharam: | https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025.zip [tentativa 1]: HTTPSConnectionPool(host='download.inep.gov.br', port=443): Max retries exceeded wit | 2024: SourceUnavailable: todas as URLs falharam: | https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2024.zip [tentativa 1]: HTTPSConnectionPool(host='download.inep.gov.br', port=443): Max retries"
+  },
+  "siconfi": {
+    "status": "ok",
+    "rows": 417,
+    "url_kind": "official",
+    "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente=2933604"
   },
   "incra_quilombolas": {
     "status": "unavailable",
@@ -107,12 +141,8 @@
     "status": "unavailable",
     "reason": "SourceUnavailable: MDS — CadÚnico (dados agregados por município): ferramentas do MDS sem API pública estável verificada. Referência: VIS Data / Cecad (MDS)"
   },
-  "siconfi": {
-    "status": "unavailable",
-    "reason": "SourceUnavailable: Tesouro Nacional — SICONFI (despesa municipal com saneamento): domínio do Tesouro bloqueado no ambiente de construção; espelho público só em nível de UF. Referência: API de dados abertos do SICONFI (apidatalake.tesouro.gov.br)"
-  },
   "sih_drsai": {
     "status": "unavailable",
-    "reason": "RuntimeError: falha ao baixar ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/RDAC2612.dbc após 4 tentativas: <urlopen error [Errno 110] Connection timed out>"
+    "reason": "error: unpack requires a buffer of 32 bytes"
   }
 }

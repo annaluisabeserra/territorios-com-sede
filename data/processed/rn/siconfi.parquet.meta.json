@@ -1,0 +1,21 @@
+{
+  "output": "siconfi.parquet",
+  "uf": "RN",
+  "sources": [
+    {
+      "source_id": "siconfi",
+      "name": "Tesouro Nacional — SICONFI, despesa municipal na função Saneamento (DCA Anexo I-E)",
+      "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente=2415008",
+      "url_kind": "official",
+      "reference_period": "2025",
+      "fetched_at": "2026-12-05T20:06:16+00:00",
+      "sha256": "1dc7dd689b9cd84aae8982ef887d08bd282e04edab47e0b4f785614750933f74",
+      "license": "Dados públicos Tesouro Nacional",
+      "notes": "DCA Anexo I-E, função 17; consultas com erro: 0"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "{\"exercicio\": 2025, \"erros\": 0, \"sem_valor\": 127}",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T20:06:17+00:00"
+}

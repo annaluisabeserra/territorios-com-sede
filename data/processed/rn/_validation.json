@@ -1,0 +1,406 @@
+{
+  "uf": "RN",
+  "errors": [],
+  "warnings": [
+    "65 saltos > 50% ao ano nas séries SNIS (últimos 8 anos)"
+  ],
+  "info": {
+    "municipios": 167,
+    "populacao_total": 3302729,
+    "fontes_indisponiveis": [
+      "sih_drsai"
+    ],
+    "saltos_series": [
+      {
+        "cod_ibge7": "2400109",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 0.889
+      },
+      {
+        "cod_ibge7": "2400109",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 6.603
+      },
+      {
+        "cod_ibge7": "2400604",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2400901",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2401651",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2403004",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2403301",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.865
+      },
+      {
+        "cod_ibge7": "2403608",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 33.965
+      },
+      {
+        "cod_ibge7": "2403608",
+        "indicador": "snis_agua_pct",
+        "ano": 2019,
+        "variacao_anual": 0.969
+      },
+      {
+        "cod_ibge7": "2403608",
+        "indicador": "snis_agua_pct",
+        "ano": 2020,
+        "variacao_anual": 30.847
+      },
+      {
+        "cod_ibge7": "2403608",
+        "indicador": "snis_agua_pct",
+        "ano": 2021,
+        "variacao_anual": 0.968
+      },
+      {
+        "cod_ibge7": "2403608",
+        "indicador": "snis_agua_pct",
+        "ano": 2022,
+        "variacao_anual": 30.746
+      },
+      {
+        "cod_ibge7": "2403905",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2404002",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2405504",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.553
+      },
+      {
+        "cod_ibge7": "2405504",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.522
+      },
+      {
+        "cod_ibge7": "2405504",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.653
+      },
+      {
+        "cod_ibge7": "2405702",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2405900",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2405900",
+        "indicador": "snis_agua_pct",
+        "ano": 2022,
+        "variacao_anual": 0.563
+      },
+      {
+        "cod_ibge7": "2406007",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.862
+      },
+      {
+        "cod_ibge7": "2406007",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2406809",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.516
+      },
+      {
+        "cod_ibge7": "2406809",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.511
+      },
+      {
+        "cod_ibge7": "2407005",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2407302",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2407609",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.82
+      },
+      {
+        "cod_ibge7": "2407609",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2408201",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.567
+      },
+      {
+        "cod_ibge7": "2408508",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.63
+      },
+      {
+        "cod_ibge7": "2408607",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2408607",
+        "indicador": "snis_agua_pct",
+        "ano": 2021,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2409308",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2409308",
+        "indicador": "snis_agua_pct",
+        "ano": 2019,
+        "variacao_anual": 1.097
+      },
+      {
+        "cod_ibge7": "2409506",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.505
+      },
+      {
+        "cod_ibge7": "2409605",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.548
+      },
+      {
+        "cod_ibge7": "2409704",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 0.895
+      },
+      {
+        "cod_ibge7": "2410009",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2410504",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2410504",
+        "indicador": "snis_agua_pct",
+        "ano": 2019,
+        "variacao_anual": 1.328
+      },
+      {
+        "cod_ibge7": "2410504",
+        "indicador": "snis_agua_pct",
+        "ano": 2020,
+        "variacao_anual": 0.667
+      },
+      {
+        "cod_ibge7": "2410900",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.968
+      },
+      {
+        "cod_ibge7": "2411106",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.603
+      },
+      {
+        "cod_ibge7": "2411403",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2411502",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 0.668
+      },
+      {
+        "cod_ibge7": "2411502",
+        "indicador": "snis_agua_pct",
+        "ano": 2019,
+        "variacao_anual": 0.729
+      },
+      {
+        "cod_ibge7": "2412401",
+        "indicador": "snis_agua_pct",
+        "ano": 2020,
+        "variacao_anual": 0.578
+      },
+      {
+        "cod_ibge7": "2412500",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2412500",
+        "indicador": "snis_agua_pct",
+        "ano": 2021,
+        "variacao_anual": 828.333
+      },
+      {
+        "cod_ibge7": "2413359",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2413359",
+        "indicador": "snis_agua_pct",
+        "ano": 2021,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2413557",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 0.797
+      },
+      {
+        "cod_ibge7": "2413557",
+        "indicador": "snis_agua_pct",
+        "ano": 2017,
+        "variacao_anual": 5.034
+      },
+      {
+        "cod_ibge7": "2413557",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.544
+      },
+      {
+        "cod_ibge7": "2414100",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2414407",
+        "indicador": "snis_agua_pct",
+        "ano": 2020,
+        "variacao_anual": 9.059
+      },
+      {
+        "cod_ibge7": "2414753",
+        "indicador": "snis_agua_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2414753",
+        "indicador": "snis_agua_pct",
+        "ano": 2018,
+        "variacao_anual": 0.687
+      },
+      {
+        "cod_ibge7": "2400901",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2016,
+        "variacao_anual": 1.0
+      },
+      {
+        "cod_ibge7": "2402006",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2019,
+        "variacao_anual": 1.437
+      },
+      {
+        "cod_ibge7": "2402105",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2017,
+        "variacao_anual": 0.506
+      },
+      {
+        "cod_ibge7": "2403202",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2018,
+        "variacao_anual": 0.693
+      },
+      {
+        "cod_ibge7": "2404200",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2018,
+        "variacao_anual": 1.263
+      },
+      {
+        "cod_ibge7": "2405603",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2018,
+        "variacao_anual": 0.658
+      },
+      {
+        "cod_ibge7": "2412005",
+        "indicador": "snis_esgoto_pct",
+        "ano": 2017,
+        "variacao_anual": 0.756
+      }
+    ]
+  }
+}

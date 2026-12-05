@@ -1,0 +1,21 @@
+{
+  "output": "municipios.parquet",
+  "uf": "PI",
+  "sources": [
+    {
+      "source_id": "ibge_municipios",
+      "name": "IBGE — Localidades (lista de municípios)",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/22/municipios",
+      "url_kind": "official",
+      "reference_period": "vigente",
+      "fetched_at": "2026-12-05T18:39:16+00:00",
+      "sha256": "f485605d2fd236462fb59f1c61dceed09aa105dc6b0c9224a60745277a3db8bb",
+      "license": "Dados públicos IBGE (uso livre com citação)",
+      "notes": ""
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T18:39:16+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "output": "censo_agua.parquet",
+  "uf": "MA",
+  "sources": [
+    {
+      "source_id": "censo_agua",
+      "name": "IBGE — Censo 2022, forma principal de abastecimento de água (moradores)",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10341/periodos/2022/variaveis/13550?localidades=N6[N3[21]]&classificacao=1821[all]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T17:49:02+00:00",
+      "sha256": "a528491cba85170c0099906b922c65daeb8ac72820c56e6cd93f8ae35759c9db",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10341 (Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urbanística do Entorno dos Domicílios, por existência de ligação à rede geral de distribuição de água e principal forma de abastecimento de água e existência e características do entorno, em Favelas e Comunidades Urbanas e fora de Favelas e Comunidades Urbanas - Municípios com presença de Favelas e Comunidades Urbanas); variável 13550 (Moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urbanística do Entorno dos Domicílios em Favelas e Comunidades Urbanas); categorias no numerador: ['Não possui ligação com a rede geral', 'Possui ligação à rede geral e a utiliza como forma principal', 'Possui ligação à rede geral, mas utiliza principalmente outra forma']"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T17:49:02+00:00"
+}

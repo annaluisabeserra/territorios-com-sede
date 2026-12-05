@@ -1,0 +1,21 @@
+{
+  "output": "populacao.parquet",
+  "uf": "MA",
+  "sources": [
+    {
+      "source_id": "censo_populacao",
+      "name": "IBGE — Censo 2022, população residente",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10147/periodos/2022/variaveis/93?localidades=N6[N3[21]]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T17:49:02+00:00",
+      "sha256": "fb19059e985cd3fc57482fe59cc268e5805472105b5201132b664272a936e969",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10147 (População residente, total e diagnosticada com autismo, por cor ou raça); variável 93 (População residente)"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T17:49:02+00:00"
+}

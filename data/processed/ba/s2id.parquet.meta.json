@@ -3,7 +3,7 @@
   "uf": "BA",
   "sources": [],
   "status": "unavailable",
-  "status_reason": "SourceUnavailable: MIDR — S2ID (decretos de situação de emergência e calamidade): sem acesso aos domínios gov.br no ambiente de construção e sem espelho público verificado. Referência: Sistema Integrado de Informações sobre Desastres (S2ID) e dados abertos do MIDR",
+  "status_reason": "SourceUnavailable: todas as URLs falharam: | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 1]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 2]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 3]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T01:57:42+00:00"
+  "generated_at": "2026-12-05T15:45:41+00:00"
 }

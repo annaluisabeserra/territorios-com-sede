@@ -1,0 +1,21 @@
+{
+  "output": "malhas.parquet",
+  "uf": "PI",
+  "sources": [
+    {
+      "source_id": "ibge_malhas",
+      "name": "IBGE — Malha municipal 2022",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/22?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=municipio",
+      "url_kind": "official",
+      "reference_period": "2022",
+      "fetched_at": "2026-12-05T18:39:16+00:00",
+      "sha256": "67639849b3f900062ab35204bfbcd746d0aa891a6abfb185c4b5dd5ec2a87fb1",
+      "license": "Dados públicos IBGE",
+      "notes": ""
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T18:39:16+00:00"
+}

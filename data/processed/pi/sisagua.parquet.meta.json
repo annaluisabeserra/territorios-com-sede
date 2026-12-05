@@ -1,0 +1,9 @@
+{
+  "output": "sisagua.parquet",
+  "uf": "PI",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "SourceUnavailable: todas as URLs falharam: | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 1]: HTTPSConnectionPool(host='opendatasus.saude.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendatasus.saude.gov.br', port=443) at 0x7f6ad2457c20>, 'Connection to opendatasus.saude.gov.br timed out. (connect timeout=120)')) | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 2]: HTTPSConnectionPool(host='opendatasus.saude.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendatasus.saude.gov.br', port=443) at 0x7f6ad2456a20>, 'Connection to opendatasus.saude.gov.br timed out. (connect timeout=120)')) | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 3]: HTTPSConnectionPool(host='opendatasus.saude.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendatasus.saude.gov.br', port=443) at 0x7f6ad2457140>, 'Connection to opendatasus.saude.gov.br timed out. (connect timeout=120)'))",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T18:46:09+00:00"
+}

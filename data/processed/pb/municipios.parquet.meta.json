@@ -1,0 +1,21 @@
+{
+  "output": "municipios.parquet",
+  "uf": "PB",
+  "sources": [
+    {
+      "source_id": "ibge_municipios",
+      "name": "IBGE — Localidades (lista de municípios)",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/25/municipios",
+      "url_kind": "official",
+      "reference_period": "vigente",
+      "fetched_at": "2026-12-05T20:30:35+00:00",
+      "sha256": "c87b860e7e08fb934e225e578a4f5fd5ec68e1050ab0f11c9c59e5e0bf61a51c",
+      "license": "Dados públicos IBGE (uso livre com citação)",
+      "notes": ""
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T20:30:35+00:00"
+}

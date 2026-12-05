@@ -5,17 +5,17 @@
     {
       "source_id": "ibge_malhas",
       "name": "IBGE — Malha municipal 2022",
-      "url": "https://github.com/ipea/geobr_prep_data/releases/download/v2.0.0/municipalities_2022_simplified.parquet",
-      "url_kind": "mirror",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/29?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=municipio",
+      "url_kind": "official",
       "reference_period": "2022",
-      "fetched_at": "2026-11-14T01:39:08+00:00",
-      "sha256": "8b1021bf7cd4b5b028b3179c88c968119786d6a930521067d3fde3bf647984c3",
+      "fetched_at": "2026-12-05T15:36:30+00:00",
+      "sha256": "909017a4f91e7950cea123d2601a53b64c70acdb2b256548be25ca9e703cc572",
       "license": "Dados públicos IBGE",
-      "notes": "geobr v2.0.0 (Ipea), malha municipal IBGE 2022 simplificada"
+      "notes": "arquivo de origem mudou desde a última atualização (sha256 anterior 8b1021bf7cd4…)"
     }
   ],
   "status": "ok",
   "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T01:39:08+00:00"
+  "generated_at": "2026-12-05T15:36:30+00:00"
 }

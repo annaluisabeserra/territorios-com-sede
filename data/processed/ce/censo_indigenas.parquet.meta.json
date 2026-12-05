@@ -1,9 +1,21 @@
 {
   "output": "censo_indigenas.parquet",
   "uf": "CE",
-  "sources": [],
-  "status": "unavailable",
-  "status_reason": "FetchError: todas as URLs falharam:",
+  "sources": [
+    {
+      "source_id": "censo_indigenas",
+      "name": "IBGE — Censo 2022, pessoas indígenas",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10168/periodos/2022/variaveis/350?localidades=N6[N3[23]]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T16:25:44+00:00",
+      "sha256": "f492795df168da1ca0ec047c1287f7efef72f04856519ea506054f1506a4b18e",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10168 (Pessoas indígenas, total e diagnosticadas com autismo); variável 350 (Pessoas indígenas)"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T02:38:33+00:00"
+  "generated_at": "2026-12-05T16:25:44+00:00"
 }

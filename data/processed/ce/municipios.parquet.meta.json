@@ -5,17 +5,17 @@
     {
       "source_id": "ibge_municipios",
       "name": "IBGE — Localidades (lista de municípios)",
-      "url": "https://storage.googleapis.com/basedosdados-public/one-click-download/br_bd_diretorios_brasil/municipio/municipio.csv.gz",
-      "url_kind": "mirror",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/23/municipios",
+      "url_kind": "official",
       "reference_period": "vigente",
-      "fetched_at": "2026-11-14T01:33:01+00:00",
-      "sha256": "15d90a189a7a58bdf21b33821af61e0fa23adc6e0d9f4dac8807119a935f27ac",
+      "fetched_at": "2026-12-05T16:25:03+00:00",
+      "sha256": "a7863c875329fc7ad47a4379310a6564a47da0114f100667046a1ff981ea213f",
       "license": "Dados públicos IBGE (uso livre com citação)",
-      "notes": "Diretório de municípios da Base dos Dados (construído a partir da DTB/IBGE); caractere '¿' corrigido para '-' nos nomes de regiões"
+      "notes": "arquivo de origem mudou desde a última atualização (sha256 anterior 15d90a189a7a…)"
     }
   ],
   "status": "ok",
   "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T02:14:02+00:00"
+  "generated_at": "2026-12-05T16:25:03+00:00"
 }

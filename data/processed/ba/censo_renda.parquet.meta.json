@@ -1,9 +1,21 @@
 {
   "output": "censo_renda.parquet",
   "uf": "BA",
-  "sources": [],
-  "status": "unavailable",
-  "status_reason": "FetchError: todas as URLs falharam:",
+  "sources": [
+    {
+      "source_id": "censo_renda",
+      "name": "IBGE — Censo 2022, rendimento domiciliar per capita",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10295/periodos/2022/variaveis/13431?localidades=N6[N3[29]]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T15:37:54+00:00",
+      "sha256": "287fdaa1fbb9f1eb0ce6eb78af01e1b9e28677b7931e7513a4cfc8e015d21f1a",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10295 (Moradores em domicílios particulares permanentes ocupados, exclusive os cuja condição no domicílio era pensionista, empregado(a) doméstico(a) ou parente do(a) empregado(a) doméstico(a), valor do rendimento domiciliar mensal per capita, médio e mediano, por sexo, cor ou raça e grupos de idade); variável 13431 (Valor do rendimento nominal médio mensal domiciliar per capita dos moradores em domicílios particulares permanentes ocupados, exclusive os cuja condição no domicílio era pensionista, empregado(a) doméstico(a) ou parente do(a) empregado(a) doméstico(a))"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T01:54:40+00:00"
+  "generated_at": "2026-12-05T15:37:54+00:00"
 }

@@ -8,14 +8,14 @@
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json",
       "url_kind": "official",
       "reference_period": "até 10/2026",
-      "fetched_at": "2026-11-14T01:51:28+00:00",
+      "fetched_at": "2026-12-05T15:37:39+00:00",
       "sha256": "e70be485d0c0223220dbae585619cc9d57ade3dcb438d33e9448d284e88783d3",
       "license": "Dados públicos",
-      "notes": "arquivo de origem mudou desde a última atualização (sha256 anterior 35c38f342ac2…)"
+      "notes": ""
     }
   ],
   "status": "ok",
   "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T02:32:20+00:00"
+  "generated_at": "2026-12-05T16:25:35+00:00"
 }

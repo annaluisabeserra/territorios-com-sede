@@ -1,9 +1,21 @@
 {
   "output": "censo_esgoto.parquet",
   "uf": "CE",
-  "sources": [],
-  "status": "unavailable",
-  "status_reason": "FetchError: todas as URLs falharam:",
+  "sources": [
+    {
+      "source_id": "censo_esgoto",
+      "name": "IBGE — Censo 2022, tipo de esgotamento sanitário (moradores)",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10053/periodos/2022/variaveis/9598?localidades=N6[N3[23]]&classificacao=11558[all]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T16:25:06+00:00",
+      "sha256": "0bea8038163923631d03b0d1376de5267545491a841ef97f7e77fabc1731d278",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10053 (Domicílios particulares permanentes ocupados e Moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urbanística do Entorno dos Domicílios, por tipo de esgotamento sanitário, existência e características do entorno); variável 9598 (Moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urbanística do Entorno dos Domicílios); categorias no numerador: ['Fossa séptica ou fossa filtro não ligada à rede', 'Rede geral, rede pluvial ou fossa ligada à rede']"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T02:29:16+00:00"
+  "generated_at": "2026-12-05T16:25:06+00:00"
 }

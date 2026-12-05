@@ -1,9 +1,21 @@
 {
   "output": "siconfi.parquet",
   "uf": "CE",
-  "sources": [],
-  "status": "unavailable",
-  "status_reason": "SourceUnavailable: Tesouro Nacional — SICONFI (despesa municipal com saneamento): domínio do Tesouro bloqueado no ambiente de construção; espelho público só em nível de UF. Referência: API de dados abertos do SICONFI (apidatalake.tesouro.gov.br)",
+  "sources": [
+    {
+      "source_id": "siconfi",
+      "name": "Tesouro Nacional — SICONFI, despesa municipal na função Saneamento (DCA Anexo I-E)",
+      "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente=2314102",
+      "url_kind": "official",
+      "reference_period": "2025",
+      "fetched_at": "2026-12-05T17:01:11+00:00",
+      "sha256": "5901df9c189cd3e0bd00b40c1de73f2470fe519837b4a3cfafb7bc0d96d2c2ee",
+      "license": "Dados públicos Tesouro Nacional",
+      "notes": "DCA Anexo I-E, função 17; consultas com erro: 0"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "{\"exercicio\": 2025, \"erros\": 0, \"sem_valor\": 71}",
   "pipeline_version": "0.1.0",
-  "generated_at": "2026-11-14T02:38:33+00:00"
+  "generated_at": "2026-12-05T17:01:12+00:00"
 }

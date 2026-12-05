@@ -1,0 +1,21 @@
+{
+  "output": "censo_quilombola.parquet",
+  "uf": "PI",
+  "sources": [
+    {
+      "source_id": "censo_quilombola",
+      "name": "IBGE — Censo 2022, pessoas quilombolas",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10089/periodos/2022/variaveis/4709?localidades=N6[N3[22]]",
+      "url_kind": "official",
+      "reference_period": "2022 (data de referência 01/08/2022)",
+      "fetched_at": "2026-12-05T18:39:24+00:00",
+      "sha256": "dd152975e07e024efe1f5c896ae8bdc8a87776691da9e202b08aa823b6b99227",
+      "license": "Dados públicos IBGE",
+      "notes": "SIDRA tabela 10089 (População residente, total e quilombola, por sexo e grupos de idade, segundo localização e situação do domicílio); variável 4709 (Pessoas quilombolas)"
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T18:39:24+00:00"
+}

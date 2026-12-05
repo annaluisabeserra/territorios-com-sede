@@ -1,0 +1,9 @@
+{
+  "output": "s2id.parquet",
+  "uf": "RN",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "SourceUnavailable: todas as URLs falharam: | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 1]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 2]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático | https://dadosabertos.mdr.gov.br/api/3/action/package_show?id=s2id_sedec [tentativa 3]: o servidor recusou o acesso automatizado (página de bloqueio do firewall); fonte fica indisponível até haver um caminho oficial para download automático",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T19:38:23+00:00"
+}

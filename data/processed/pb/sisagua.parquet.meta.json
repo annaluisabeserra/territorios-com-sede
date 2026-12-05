@@ -1,0 +1,9 @@
+{
+  "output": "sisagua.parquet",
+  "uf": "PB",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "SourceUnavailable: todas as URLs falharam: | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 1]: HTTPSConnectionPool(host='dadosabertos.saude.gov.br', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='dadosabertos.saude.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")) | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 2]: HTTPSConnectionPool(host='dadosabertos.saude.gov.br', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='dadosabertos.saude.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")) | https://opendatasus.saude.gov.br/api/3/action/package_show?id=sisagua-controle-mensal-parametros-basicos [tentativa 3]: HTTPSConnectionPool(host='dadosabertos.saude.gov.br', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='dadosabertos.saude.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T20:31:44+00:00"
+}

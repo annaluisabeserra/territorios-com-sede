@@ -1,0 +1,21 @@
+{
+  "output": "malhas.parquet",
+  "uf": "MA",
+  "sources": [
+    {
+      "source_id": "ibge_malhas",
+      "name": "IBGE — Malha municipal 2022",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/21?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=municipio",
+      "url_kind": "official",
+      "reference_period": "2022",
+      "fetched_at": "2026-12-05T17:49:01+00:00",
+      "sha256": "74e94df4a853440b185d791650fde2938c10c39a4468045c58c0673db22e453b",
+      "license": "Dados públicos IBGE",
+      "notes": ""
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T17:49:01+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "output": "municipios.parquet",
+  "uf": "RN",
+  "sources": [
+    {
+      "source_id": "ibge_municipios",
+      "name": "IBGE — Localidades (lista de municípios)",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/24/municipios",
+      "url_kind": "official",
+      "reference_period": "vigente",
+      "fetched_at": "2026-12-05T19:30:58+00:00",
+      "sha256": "8744e81fe79c5931ae444f5f0c84b2dcdbc5066047c47679e51b8487f5ce85f4",
+      "license": "Dados públicos IBGE (uso livre com citação)",
+      "notes": ""
+    }
+  ],
+  "status": "ok",
+  "status_reason": "",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T19:30:58+00:00"
+}

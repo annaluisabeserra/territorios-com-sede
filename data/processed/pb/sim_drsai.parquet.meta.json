@@ -1,0 +1,9 @@
+{
+  "output": "sim_drsai.parquet",
+  "uf": "PB",
+  "sources": [],
+  "status": "unavailable",
+  "status_reason": "error: unpack requires a buffer of 32 bytes",
+  "pipeline_version": "0.1.0",
+  "generated_at": "2026-12-05T20:31:34+00:00"
+}
